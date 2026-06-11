@@ -1,0 +1,32 @@
+*{
+  margin:0px;
+  padding : 0px;
+  box-sizing: border-box;
+  font-family: 'helvetica neue';
+  color:#ffff
+}
+html,
+body {
+  height: 100%;
+  width:100%;
+
+}
+body{
+  background-color: #111;
+}
+
+.btn{
+  background-color: red;
+  width:fit-content;
+  padding:10px 20px;
+  border-radius: 5px;
+  margin:5px;
+}
+
+.header{
+  background-color: lightgreen;
+  display:flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
